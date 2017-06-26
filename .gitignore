@@ -4,3 +4,5 @@
 Gemfile.lock
 Berksfile.lock
 nbproject
+config.bat
+node_modules
